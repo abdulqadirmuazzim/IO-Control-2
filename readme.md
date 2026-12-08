@@ -112,9 +112,10 @@ The first project was simulated in Wokwi. The screenshots show the LED pattern f
 | Right | ![Project 1 Right mode](static/project1/R-mode.png) |
 | Move | ![Project 1 Move mode](static/project1/M-mode.png) |
 
-[![Project 1 simulation video thumbnail](static/project1/S-mode.png)](static/project1/sketch.mp4)
-<a href="static/project1/S-mode.png)](static/project1/sketch.mp4">something </a>
-Select the thumbnail to open the Project 1 simulation video.
+<video controls width="640" poster="static/project1/S-mode.png">
+  <source src="static/project1/sketch.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="static/project1/sketch.mp4">Open the Project 1 simulation video</a>.
+</video>
 
 ## Project 2: Two-Arduino serial control
 
@@ -266,9 +267,10 @@ The second project was simulated in Proteus Professional. The available screensh
 | Right pressed | ![Project 2 Right pressed](static/project2/R_pressed.png) |
 | Move pressed | ![Project 2 Move pressed](static/project2/M_pressed.png) |
 
-[![Project 2 serial simulation video thumbnail](static/project2/setup.png)](static/project2/Arduino%20serial.mp4)
-
-Select the thumbnail to open the Project 2 serial simulation video.
+<video controls width="640" poster="static/project2/setup.png">
+  <source src="static/project2/Arduino%20serial.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="static/project2/Arduino%20serial.mp4">Open the Project 2 simulation video</a>.
+</video>
 
 ## Notes for building or simulating
 
